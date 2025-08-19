@@ -1,0 +1,2 @@
+Libro {codigo = "mnb123", prestamo = 2025-08-19 03:34:44.7857848 UTC, devolucion = Nothing}
+Libro {codigo = "abc321", prestamo = 2025-08-19 03:34:31.4485821 UTC, devolucion = Just 2025-08-19 03:34:53.7122415 UTC}
